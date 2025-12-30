@@ -101,7 +101,7 @@ Support & Documentation
 Comprehensive Plugin Manual	✓ Yes	   ✓ Yes
 Multi-Language Interface Support	✓ Yes	   ✓ Yes
 In-Dashboard Help & Tooltips	✓ Yes	   ✓ Yes
-Price	✓ FREE	   $105 Lifetime ✓
+Price	✓ FREE	   $105 Lifetime ✓ "PRO VERSION HERE":https://payhip.com/b/AS3Pt
  	 	 
 -------------------------------------------------------------------------------------------------------
 
